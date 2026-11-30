@@ -1,4 +1,4 @@
-# Major Capstone Project – Data Analytics using Python
+# Major Capstone Project - Data Analytics using Python
 
 Team: Aadya Shreysee, Anushka Singh, Neha Patel, Joy Mann, Vaishali Verma
 
